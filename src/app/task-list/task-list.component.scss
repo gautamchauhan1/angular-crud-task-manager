@@ -1,12 +1,77 @@
-table{
-    width: 100%;
+table {
+  width: 100%;
 }
 
-.toolbar
-{
-    display: flex;
-    justify-content: space-between;
-    gap: 10px;
-    margin: 0 auto;
-    height: 90px;
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  height: 72px;
+  padding: 0 16px;
+}
+
+.toolbar-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.search-field {
+  width: 100%;
+  margin-top: 16px;
+}
+
+.priority-filters {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 16px;
+
+  button.active-filter {
+    background-color: #1976d2;
+    color: #fff;
+    border-color: #1976d2;
+  }
+}
+
+.priority-badge {
+  display: inline-block;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.badge-high {
+  background-color: #fde8e8;
+  color: #b91c1c;
+  border: 1px solid #f8b4b4;
+}
+
+.badge-medium {
+  background-color: #fef3c7;
+  color: #b45309;
+  border: 1px solid #fcd34d;
+}
+
+.badge-low {
+  background-color: #dcfce7;
+  color: #15803d;
+  border: 1px solid #86efac;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 20px;
+
+  p {
+    display: inline-block;
+    padding: 8px 16px;
+    font-size: 16px;
+    color: #7f1d1d;
+    font-weight: 700;
+    border: 1px dashed #15803d;
+  }
 }
